@@ -53,6 +53,6 @@ Tiết kiệm chi phí lưu trữ, in ấn và bảo quản giấy tờ 
 
 ![](http://18001166.vn/data/upload/hoa-don-dien-tu-vnpt--invoice-18001166(1).jpg)
 
-VNPT sẽ mang lại nhiều điều bất ngờ thú vị cho khách hàng và một phần giúp khách hàng tiết kiệm được chi phí.Hãy nhanh tay gọi 18001166 để tư vấn nhiệt tình và lắp đặt  nhé.
+VNPT sẽ mang lại nhiều điều bất ngờ thú vị cho khách hàng và một phần giúp khách hàng tiết kiệm được chi phí.Hãy nhanh tay gọi 18001166 để tư vấn nhiệt tình và lắp đặt **HÓA ĐƠN ĐIỆN TỬ VNPT** nhé.
 Hotline hỗ trợ : 0888507007
 
