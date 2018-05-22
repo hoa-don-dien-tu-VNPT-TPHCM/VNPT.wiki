@@ -1,6 +1,6 @@
 Chương trình khuyến mãi internet cáp quang VNPT  sẽ được triển khai trong t6/2016 sắp tới chương trình hấp dẫn với khuyến mãi siêu khủng tốc độ đường truyền internet cáp quang siêu tốc với phương châm : "  thỏa sức lướt Net với FiberVNN "
 
-http://18001166.vn/data/upload/baner-18001166.jpg
+![FIBERVNN](http://18001166.vn/data/upload/internet-vnpt-18001166-1526298883-.jpg)
 
 **Nhiều sự kiện lớn sắp diễn ra đầy hứa hẹn trong tháng 6 sắp diễn ra với những ưu đãi hấp dẫn:**
 
