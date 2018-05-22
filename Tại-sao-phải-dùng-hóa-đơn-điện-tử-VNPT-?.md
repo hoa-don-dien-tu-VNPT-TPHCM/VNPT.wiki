@@ -41,8 +41,6 @@ Rút ngắn thời gian thanh toán do việc lập, gửi/nhận hóa đơn đ�
 
 Thúc đẩy việc hiện đại hóa công tác quản trị Doanh nghiệp.
 
-                  ![](http://18001166.vn/data/upload/loiichinvoice.jpg)
-
 **Tại sao nên sử dụng hóa đơn điện tử?**
 
 **Hóa đơn điện tử** là xu hướng trong thời đại cách mạng công nghệ số hiện nay, với việc tối ưu hiệu quả công việc cho doanh nghiệp.
