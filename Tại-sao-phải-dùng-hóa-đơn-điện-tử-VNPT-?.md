@@ -3,7 +3,7 @@
 
 **Lợi ích - Chức năng khi sử dụng Hóa đơn điện tử VNPT:**
 
-a.Tiết kiệm chi phí:
+**a.Tiết kiệm chi phí:**
 
 In hóa đơn (Chỉ cần in hóa đơn trong trường hợp khách hàng có yêu cầu sử dụng hóa đơn giấy)
 
@@ -11,7 +11,7 @@ Phát hành hóa đơn đến khách hàng (được phát hành qua phương ti
 
 Lưu trữ hóa đơn (lưu trữ bằng các phương tiện điện tử với chi phí nhỏ).
 
-b. Dễ dàng quản lý:
+**b. Dễ dàng quản lý:**
 
 Thuận tiện hạch toán, kế toán, đối chiếu dữ liệu.
 
@@ -21,7 +21,7 @@ Không xảy ra mất mát, hư hỏng, thất lạc hóa đơn.
 
 Thuận tiện cho việc kiểm tra của đơn vị quản lý thuế.
 
-c. Thuận tiện sử dụng:
+**c. Thuận tiện sử dụng:**
 
 Phát hành nhanh chóng theo lô lớn.
 
@@ -29,7 +29,7 @@ Dễ dàng trong việc lưu trữ.
 
 Đơn giản hóa việc quản lý, thống kê, tìm kiếm hóa đơn.
 
-d. An toàn dễ khai thác dữ liệu::
+**d. An toàn dễ khai thác dữ liệu:**
 
 Có tem chống giả QR code, Bar code..., đảm bảo an toàn cho các đơn vị tiếp nhận hóa đơn.
 
