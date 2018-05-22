@@ -1,6 +1,6 @@
 Hóa đơn điện tử VNPT là loại hóa đơn tập hợp các thông tin điện tử về mua bán hàng hóa, cung ứng dịch vụ, có chức năng hiển thị những thông tin và dữ liệu về việc kinh doanh mua bán tương tự các hóa đơn giấy thông thường. Tuy nhiên Hóa đơn điện tử VNPT được phần mềm khởi tạo, lập, gửi, nhận, xử lý các dữ liệu trên hệ thống máy tính của đơn vị đã được cấp mã số thuế, được quản lý và lưu trữ hoàn toàn bằng các phương tiện điện tử theo quy định của pháp luật về giao dịch điện tử.
 
-                     ![](http://18001166.vn/data/upload/loiichinvoice.jpg)
+                       ![](http://18001166.vn/data/upload/hddtlogo.jpg)                
 
 **# Tại sao nên sử dụng hóa đơn điện tử?**
 
@@ -12,12 +12,14 @@ Tiết kiệm chi phí lưu trữ, in ấn và bảo quản giấy tờ 
 
 ![](http://18001166.vn/data/upload/hoa-don-dien-tu-vnpt--invoice-18001166(1).jpg)
 
-                         Bảng giá cước dịch vụ Hóa đơn điện tử VNPT Invoice
+                         **Bảng giá cước dịch vụ Hóa đơn điện tử VNPT Invoice**
 
 ![](http://18001166.vn/data/upload/bang-gia-hoa-don-dien-tu-vnpt-invoice-18001166.png)
 
 Hãy nhanh tay tham gia đăng ký để hưởng nhiều ưu đãi hấp dẫn của VNPT dành cho khách hàng.
 
-Thông tin chi tiết lắp đặt 
-hotline: 0888507007 
+Thông tin chi tiết lắp đặt :
+
+hotline: 0888507007
+ 
 http//:www.18001166.vn
