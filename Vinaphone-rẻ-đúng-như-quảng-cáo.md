@@ -1,4 +1,4 @@
-**Vinaphone trả sau **, mọi người còn lo ngại rằng sử dụng trả sau sẽ không  kiểm soát được dòng tiền ? nhà mạng có lừa gạt gì không ? khách hàng e ngại có nên sử dụng vinaphone trả sau hay không ? quá nhiều thắc mắc mà hầu như tâm lý khách hàng nào cũng e ngại sử dụng trả sau.
+**Vinaphone trả sau** , mọi người còn lo ngại rằng sử dụng trả sau sẽ không  kiểm soát được dòng tiền ? nhà mạng có lừa gạt gì không ? khách hàng e ngại có nên sử dụng vinaphone trả sau hay không ? quá nhiều thắc mắc mà hầu như tâm lý khách hàng nào cũng e ngại sử dụng trả sau.
 
 ![vinaphone tra sau ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2Fsim-vinaphone-doanh-nghiep-18001166.jpg&container=blogger&gadget=a&rewriteMime=image%2F*)
 
@@ -15,7 +15,7 @@ Hòa mạng mới được chọn số đẹp , dễ nhớ ( sim 10 số )
 Nhân viên xuống tận nhà làm thủ tục , thủ tục đơn giản nhanh chóng và nhiệt tình.
 Vinaphone trả sau muốn mang đến cho khách hàng sự tiện lợi sử dụng và tiết kiệm chi phí.khách hàng  sau khi sử dụng xong sẽ cảm nhận được Vinaphone trả sau rẻ , tiết kiệm như thế nào ? và không còn e ngại chần chừ nữa mà tham gia hòa mạng trả sau liền tay.
 
-                                **  BẢNG GIÁ THAM KHẢO VINAPHONE TRẢ SAU : **
+                                **BẢNG GIÁ THAM KHẢO VINAPHONE TRẢ SAU **:
 
 ![bang gia ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2Fvd89-vinaphone-tra-sau-18001166(1).png&container=blogger&gadget=a&rewriteMime=image%2F*)
 
