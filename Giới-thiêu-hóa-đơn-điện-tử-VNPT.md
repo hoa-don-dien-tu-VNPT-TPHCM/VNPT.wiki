@@ -1,6 +1,6 @@
 **1. Giới thiệu về Hóa đơn điện tử VNPT Invoice:**
 
-Hóa đơn điện tử VNPT Invoice là loại hóa đơn tập hợp các thông tin điện tử về mua bán hàng hóa, cung ứng dịch vụ, có chức năng hiển thị những thông tin và dữ liệu về việc kinh doanh mua bán tương tự các hóa đơn giấy thông thường. Tuy nhiên Hóa đơn điện tử VNPT được phần mềm khởi tạo, lập, gửi, nhận, xử lý các dữ liệu trên hệ thống máy tính của đơn vị đã được cấp mã số thuế, được quản lý và lưu trữ hoàn toàn bằng các phương tiện điện tử theo quy định của pháp luật về giao dịch điện tử.
+**Hóa đơn điện tử VNPT Invoice** là loại hóa đơn tập hợp các thông tin điện tử về mua bán hàng hóa, cung ứng dịch vụ, có chức năng hiển thị những thông tin và dữ liệu về việc kinh doanh mua bán tương tự các hóa đơn giấy thông thường. Tuy nhiên Hóa đơn điện tử VNPT được phần mềm khởi tạo, lập, gửi, nhận, xử lý các dữ liệu trên hệ thống máy tính của đơn vị đã được cấp mã số thuế, được quản lý và lưu trữ hoàn toàn bằng các phương tiện điện tử theo quy định của pháp luật về giao dịch điện tử.
 
 ![HOA DON DIEN TU ](http://18001166.vn/data/upload/hddtlogo.jpg)
 
@@ -11,8 +11,6 @@ Hóa đơn điện tử VNPT Invoice là loại hóa đơn tập hợp các th
 * Tên người mua, Tên đơn vị mua, Mã số thuế, Địa chỉ đơn vị mua;
 * Các chỉ mục trong bảng thống kê: STT, Tên hàng hóa dịch vụ, Đơn vị tính, Số lượng, Đơn giá, Thành tiền, Thuế suất GTGT, Tổng số tiền thanh toán bằng số và bằng chữ.
 * Chữ ký số của người lập hóa đơn (bên bán hàng); ngày, tháng, năm lập hóa đơn.
-
-![BIEU MAU ](http://18001166.vn/data/upload/mau-hoa-don-dien-tu-vnpt-18001166_vn%20(2).jpg)
 
 **3. Lợi ích - Chức năng khi sử dụng Hóa đơn điện tử VNPT E-Invoice:**
 
