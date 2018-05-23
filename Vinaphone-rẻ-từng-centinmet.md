@@ -11,9 +11,9 @@
 
 **Sau đây bảng cước tham khảo gói cước Vinaphone trả sau :**
 
+![bang cuoc ](http://18001166.vn/data/upload/bang-gia-vinaphone-ca-nhan-18001166.png)
 
 
-![Bnag cuoc Vinaphone tra sau ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2Fbang-gia-vinaphone-ca-nhan-18001166.png&container=blogger&gadget=a&rewriteMime=image%2F*)
 
 Nhanh tay hòa mạng Vinaphone trả sau còn có cơ hội nhận vé đi Nga xem trực tiếp worldcup 2018 sẽ diễn ra từ ngày 14/06/2018.
 
