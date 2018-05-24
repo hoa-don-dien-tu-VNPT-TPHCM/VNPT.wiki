@@ -15,14 +15,21 @@
 **Thông số chi tiết** :
 
 Băng thông trong nước : từ 20Mbps đến 60Mbps 
+
 Băng thông internet cam kết chuẩn quốc tế tối thiểu từ 512Kbps đến 1024Kbps
+
 Cước thuê bao hàng tháng chỉ từ 150.000 ( chưa VAT ) 
+
 Ký hợp đồng tại nhà và thủ tục cực kỳ đơn giản , nhanh chóng.
+
 Lắp internet cáp quang VNPT giá rẻ tại quận 6 khách hàng sẽ được hưởng ưu đãi sau : 
 
 Giảm 100% phí hòa mạng 
+
 Trang bị miễn phí modem có tích hợp wifi 4 cổng
+
 Giảm cước trực tiếp lên tới 25%
+
 Chính sách đặc biệt cho khách hàng trả trước cước 
 
 
