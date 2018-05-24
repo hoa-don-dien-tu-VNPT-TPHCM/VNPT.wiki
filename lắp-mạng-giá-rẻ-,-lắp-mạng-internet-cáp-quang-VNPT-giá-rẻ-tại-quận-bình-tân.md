@@ -13,19 +13,25 @@
 **Lắp mạng internet cáp quang VNPT giá rẻ tại quận bình tân khách hàng sẽ được hưởng ưu đãi sau :**
 
 Giảm 100% phí hòa mạng 
+
 Trang bị miễn phí modem có tích hợp wifi 4 cổng
+
 Giảm cước trực tiếp lên tới 25%
+
 Chính sách đặc biệt cho khách hàng trả trước cước 
 
 **Thông số chi tiết** : 
 
 Băng thông trong nước : từ 20Mbps đến 60Mbps 
+
 Băng thông internet cam kết chuẩn quốc tế tối thiểu từ 512Kbps đến 1024Kbps
-Cước thuê bao hàng tháng chỉ từ 150.000 ( chưa VAT ) 
+
+Cước thuê bao hàng tháng chỉ từ 150.000 ( chưa VAT )
+ 
 Ký hợp đồng tại nhà và thủ tục cực kỳ đơn giản , nhanh chóng.
 
 
-                          ** Sau đây là bảng cước khi lắp mạng internet cáp quang VNPT**
+                          **Sau đây là bảng cước khi lắp mạng internet cáp quang VNPT**
 
 
 ![bang cuoc lap mang ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2F20-net(1).png&container=blogger&gadget=a&rewriteMime=image%2F*)
