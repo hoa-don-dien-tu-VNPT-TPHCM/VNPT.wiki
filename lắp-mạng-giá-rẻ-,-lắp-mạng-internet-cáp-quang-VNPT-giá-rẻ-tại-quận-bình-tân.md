@@ -25,24 +25,24 @@ Cước thuê bao hàng tháng chỉ từ 150.000 ( chưa VAT )
 Ký hợp đồng tại nhà và thủ tục cực kỳ đơn giản , nhanh chóng.
 
 
-                           **Sau đây là bảng cước khi lắp mạng internet cáp quang VNPT** : 
+                          ** Sau đây là bảng cước khi lắp mạng internet cáp quang VNPT**
 
 
 ![bang cuoc lap mang ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2F20-net(1).png&container=blogger&gadget=a&rewriteMime=image%2F*)
 
 
 
-                                 **Bảng cước lắp mạng internet cáp quang VNPT **
+                               **  Bảng cước lắp mạng internet cáp quang VNPT**
 
 
-    **Các gói cước tốc độ từ 30Mbps đến 80Mbps dành cho doanh nghiệp vừa và nhỏ( cam kết tốc độ quốc tế cao )**
+   ** Các gói cước tốc độ từ 30Mbps đến 80Mbps dành cho doanh nghiệp vừa và nhỏ( cam kết tốc độ quốc tế cao )**
 
 ![bang cuoc danh cho doanh nghiep ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2FVIP30-80.png&container=blogger&gadget=a&rewriteMime=image%2F*)
 
 
 
 
-   **Các gói cước tốc độ từ 90Mbps đến 300Mbps dành cho doanh nghiệp lớn (cam kết tốc độ quốc tế cao )**
+  ** Các gói cước tốc độ từ 90Mbps đến 300Mbps dành cho doanh nghiệp lớn (cam kết tốc độ quốc tế cao )**
 
 
 ![bang cuoc danh cho doanh nghiep ](https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2F18001166.vn%2Fdata%2Fupload%2F90-300(1).png&container=blogger&gadget=a&rewriteMime=image%2F*)
